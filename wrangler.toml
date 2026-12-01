@@ -1,3 +1,22 @@
 name = "the-office-journal"
 compatibility_date = "2026-11-01"
 pages_build_output_dir = "out"
+
+# Per-click log for the affiliate gateway in functions/go/[[path]].ts.
+#
+# Declared here rather than in the dashboard because this file exists: once a
+# Pages project has a Wrangler config with pages_build_output_dir, Cloudflare
+# treats the file as the source of truth and the dashboard's Bindings section
+# becomes read-only - its "Add" button is greyed out by design.
+#
+# Kept at the top level, NOT under [env.production]. analytics_engine_datasets
+# is a non-inheritable key: overriding any non-inheritable key for a named
+# environment forces every other non-inheritable key to be restated in that
+# same environment or the config fails validation at deploy time. Top-level
+# applies to production, which is what we want, with none of that coupling.
+#
+# Bindings take effect on the NEXT deployment, so a redeploy is required
+# after this lands. Until then the Function falls back to console.log.
+[[analytics_engine_datasets]]
+binding = "AFFILIATE_CLICKS"
+dataset = "affiliate_clicks"

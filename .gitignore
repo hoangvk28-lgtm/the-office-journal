@@ -12,3 +12,6 @@ tests/go.mjs
 # public, so these stay local. Back them up outside git.
 reports/affiliate-click-anomaly.md
 reports/cloudflare-traffic-*.json
+
+# wrangler local dev state
+.wrangler/

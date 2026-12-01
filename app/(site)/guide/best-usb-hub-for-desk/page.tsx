@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
+import { affiliateHref, amazonSearchHref } from "@/lib/affiliate";
 import {
   guideTitle,
   guideDescription, metaTitle, metaDescription,
@@ -84,7 +85,7 @@ function HubCard({ hub }: { hub: UsbHub }) {
             </div>
             <div className="flex flex-col items-end gap-1.5 shrink-0">
               <ScoreChip score={hub.score} />
-              <a href={hub.amazonUrl} target="_blank" rel="nofollow sponsored noopener noreferrer"
+              <a href={affiliateHref(hub.amazonUrl)} target="_blank" rel="nofollow sponsored noopener noreferrer"
                 className="text-xs font-bold px-3 py-1.5 rounded-lg text-white whitespace-nowrap" style={{ background: "#FF9900" }}>
                 Check price
               </a>
@@ -288,7 +289,7 @@ export default async function BestUsbHubForDeskPage() {
                       <td className="px-4 py-3 text-xs text-ink-secondary hidden sm:table-cell">{item.ports}</td>
                       <td className="px-4 py-3 text-center"><ScoreChip score={item.score} /></td>
                       <td className="px-4 py-3">
-                        <a href={item.amazonUrl} target="_blank" rel="nofollow sponsored noopener noreferrer"
+                        <a href={affiliateHref(item.amazonUrl)} target="_blank" rel="nofollow sponsored noopener noreferrer"
                           className="text-xs font-semibold px-3 py-1.5 rounded-lg text-white whitespace-nowrap inline-block" style={{ background: "#FF9900" }}>
                           Check price
                         </a>
@@ -403,7 +404,7 @@ export default async function BestUsbHubForDeskPage() {
         <div className="my-10 p-8 rounded-2xl flex flex-col items-center text-center" style={{ background: "linear-gradient(135deg, #fff7ed, #fff3e0)", border: "1px solid #fed7aa" }}>
           <p className="text-base font-semibold text-ink mb-1">Browse all USB hubs for desk on Amazon</p>
           <p className="text-sm text-ink-secondary mb-5">See current prices, deals, and Prime shipping options</p>
-          <a href="https://www.amazon.com/s?k=powered+usb+hub+for+desk&tag=theofficejournal-20" target="_blank" rel="nofollow sponsored noopener noreferrer"
+          <a href={amazonSearchHref("powered usb hub for desk")} target="_blank" rel="nofollow sponsored noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white transition-all hover:opacity-90" style={{ background: "#FF9900" }}>
             <svg className="w-4 h-4 shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
               <path d="M12.26 18.36C9.18 20.34 4.76 21.38 1 20.16c-.38-.13-.33-.44.08-.35 3.47.67 7.77-.07 10.6-1.82.47-.27.87.17.58.37zm1.06-1.17c-.43-.56-2.85-.27-3.94-.13-.33.04-.38-.25-.08-.46 1.93-1.36 5.1-.97 5.47-.51.37.46-.1 3.63-1.91 5.14-.28.23-.54.11-.42-.2.41-.98 1.32-3.28.88-3.84z" />

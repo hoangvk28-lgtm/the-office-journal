@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Container } from "@/components/layout/Container";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
+import { affiliateHref, amazonSearchHref } from "@/lib/affiliate";
 import {
   guideTitle,
   guideDescription, metaTitle, metaDescription,
@@ -56,7 +57,7 @@ function ProductCard({ product }: { product: OrgProduct }) {
               {product.score.toFixed(1)}
             </span>
             <a
-              href={product.amazonUrl}
+              href={affiliateHref(product.amazonUrl)}
               target="_blank"
               rel="nofollow sponsored noopener noreferrer"
               className="text-xs font-bold px-3 py-1.5 rounded-lg text-white whitespace-nowrap"
@@ -468,7 +469,7 @@ export default async function SmallDeskOrganizationIdeasPage() {
                       <td className="px-4 py-2.5">
                         {prod && (
                           <a
-                            href={prod.amazonUrl}
+                            href={affiliateHref(prod.amazonUrl)}
                             target="_blank"
                             rel="nofollow sponsored noopener noreferrer"
                             className="text-xs font-semibold px-2.5 py-1.5 rounded-lg text-white whitespace-nowrap inline-block"
@@ -596,7 +597,7 @@ export default async function SmallDeskOrganizationIdeasPage() {
                   <p className="text-xs text-ink-muted mb-2">{item.note}</p>
                   <div className="flex items-center justify-between">
                     {prod && (
-                      <a href={prod.amazonUrl} target="_blank" rel="nofollow sponsored noopener noreferrer" className="text-xs font-bold px-2.5 py-1 rounded-lg text-white" style={{ background: "#FF9900" }}>View</a>
+                      <a href={affiliateHref(prod.amazonUrl)} target="_blank" rel="nofollow sponsored noopener noreferrer" className="text-xs font-bold px-2.5 py-1 rounded-lg text-white" style={{ background: "#FF9900" }}>View</a>
                     )}
                   </div>
                 </div>
@@ -612,7 +613,7 @@ export default async function SmallDeskOrganizationIdeasPage() {
           <p className="text-base font-semibold text-ink mb-1">Browse all desk organization products on Amazon</p>
           <p className="text-sm text-ink-secondary mb-5">See current prices, deals, and Prime shipping options</p>
           <a
-            href="https://www.amazon.com/s?k=desk+organization+small+desk&tag=theofficejournal-20"
+            href={amazonSearchHref("desk organization small desk")}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white transition-all hover:opacity-90"

@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
+import { affiliateHref, amazonSearchHref } from "@/lib/affiliate";
 import {
   guideTitle,
   metaTitle,
@@ -42,7 +43,7 @@ function ProductSection({ product }: { product: MultiDrawerCabinet }) {
       <div className="rounded-2xl border border-border bg-white overflow-hidden shadow-card">
         <div className="flex flex-col sm:flex-row gap-5 p-5">
           <a
-            href={product.amazonUrl}
+            href={affiliateHref(product.amazonUrl)}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
             className="shrink-0 flex items-center justify-center w-full sm:w-60 h-52 rounded-xl border border-border bg-gray-50 overflow-hidden hover:opacity-90 transition-opacity"
@@ -92,7 +93,7 @@ function ProductSection({ product }: { product: MultiDrawerCabinet }) {
               {product.skipIf}
             </p>
             <a
-              href={product.amazonUrl}
+              href={affiliateHref(product.amazonUrl)}
               target="_blank"
               rel="nofollow sponsored noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold text-white hover:opacity-90 transition-opacity w-fit mt-auto"
@@ -507,7 +508,7 @@ export default async function Best3And4DrawerWoodFileCabinetsPage() {
                 className="rounded-2xl border border-border bg-white overflow-hidden"
               >
                 <a
-                  href={product.amazonUrl}
+                  href={affiliateHref(product.amazonUrl)}
                   target="_blank"
                   rel="nofollow sponsored noopener noreferrer"
                   className="block w-full h-44 bg-gray-50 border-b border-border overflow-hidden hover:opacity-90 transition-opacity"
@@ -532,7 +533,7 @@ export default async function Best3And4DrawerWoodFileCabinetsPage() {
                     {product.whyItWorks.split(". ")[0]}.
                   </p>
                   <a
-                    href={product.amazonUrl}
+                    href={affiliateHref(product.amazonUrl)}
                     target="_blank"
                     rel="nofollow sponsored noopener noreferrer"
                     className="inline-flex items-center gap-2 px-3 py-2 rounded-lg text-xs font-bold text-white hover:opacity-90 transition-opacity w-fit mt-1"
@@ -722,7 +723,7 @@ export default async function Best3And4DrawerWoodFileCabinetsPage() {
             Filter by drawer count, finish, and price. All Prime-eligible options available.
           </p>
           <a
-            href="https://www.amazon.com/s?k=3+drawer+wood+file+cabinet&tag=theofficejournal-20"
+            href={amazonSearchHref("3 drawer wood file cabinet")}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white font-bold text-sm hover:bg-gray-50 transition-colors"

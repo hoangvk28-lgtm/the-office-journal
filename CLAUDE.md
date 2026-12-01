@@ -218,6 +218,42 @@ rel="noopener noreferrer sponsored"
 target="_blank"
 ```
 
+### MANDATORY: Affiliate links are never raw amazon.com URLs - always `/go/` (added 2026-12-01)
+
+**Background.** Amazon Associates reported ~964 clicks in one day on `theofficejournal-20` against almost no GA4 traffic and zero orders (and 349 on `gardeningisezee-20`, also zero orders), while the healthy sibling site `worthrated-20` converted 178 clicks into 36 orders. The cause was crawlers following outbound links: the build emitted **321,356 tagged amazon.com URLs across 5,839 pages** (~26-34 per guide), `robots.txt` allowed every SEO/backlink crawler, and the 4,790 new URLs opened by commit `f2561aca` (2026-11-27) plus an IndexNow ping produced a crawl surge that peaked three days later. Sustained zero-conversion click volume is the pattern Amazon flags as "invalid / artificially generated traffic", which risks the whole account - including the site that actually earns.
+
+**The rule.** No `href` anywhere in the codebase may be a raw `amazon.com` URL. Every affiliate link renders as a same-origin `/go/` path:
+
+```
+/go/dp/<ASIN>    ->  https://www.amazon.com/dp/<ASIN>?tag=<TAG>
+/go/s?k=<query>  ->  https://www.amazon.com/s?k=<query>&tag=<TAG>
+```
+
+- Build hrefs with `affiliateHref()`, `amazonSearchHref()` or `affiliateHrefForAsin()` from `lib/affiliate.ts`. `withAmazonTag()` is kept as a historical alias and now routes through `/go/` too.
+- `functions/go/[[path]].ts` (Cloudflare Pages Function) resolves these, attaches the tag **server-side**, and logs every click's user-agent and Cloudflare `verifiedBotCategory`. That click log is the project's evidence if Amazon ever queries the traffic - it is the only thing that distinguishes "crawlers did this" from an unsupported assertion. Do not remove the logging.
+- The redirect is **302, never 301**: a permanent redirect gets cached by browsers and CDNs, and a cached click never reaches the Function, which would put silent holes in the click log.
+- `robots.txt` disallows `/go/`, and every redirect carries `X-Robots-Tag: noindex, nofollow`.
+
+**`AMAZON_TAG` must never appear in stored data or in rendered output.** It lives only in `lib/affiliate.ts` and in the Function. Tags stored in `data/guides/<slug>.ts` were stripped on 2026-12-01 (31,069 occurrences across 4,919 files; ASINs untouched) because Next serializes client-component props into the inline RSC payload embedded in every HTML page - so a tagged `amazonUrl` in data stayed crawlable even when the rendered `href` was already `/go/`. `buildAmazonUrl()` now returns an untagged URL for this reason.
+
+**Before marking any batch or generator change done, run these three checks** - none of them is caught by `tsc --noEmit` or by the build:
+
+```bash
+# 1. No tagged URL may survive anywhere in the build output.
+grep -rl "tag=$AMAZON_TAG" out | wc -l            # must be 0
+
+# 2. No raw amazon.com href may survive in source.
+grep -rnE 'href=(\{[A-Za-z0-9_.]*amazonUrl\}|"https://www\.amazon\.com)' app components --include=*.tsx
+
+# 3. Every generated /go/ link must actually resolve. Extract the real links
+#    from out/ and run them through the bundled Function - a validator that is
+#    too strict silently 404s real links. An early version of the search
+#    validator rejected "$" and would have broken 565 of 4,758 real "under
+#    $100" search links with no build-time signal.
+```
+
+Also beware double-encoding: helpers that return search text must return it **unencoded**, because `amazonSearchHref()` applies `encodeURIComponent()`. `toAmazonSearchQuery()` previously returned `"+"`-joined text (it was interpolated straight into a query string) and would have produced literal `%2B` in every search link.
+
 ### Disclosure Requirements
 - Every page with affiliate links must show `<AffiliateDisclosureBar>` (from `components/affiliate/AffiliateDisclosureBar.tsx`)
 - Required disclosure wording (exact): _"We may earn a commission when you buy through Amazon links. This guide is based on product specs, buyer feedback, use cases, and comparison criteria — not paid placement."_

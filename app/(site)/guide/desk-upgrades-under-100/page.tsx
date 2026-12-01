@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
+import { affiliateHref, amazonSearchHref } from "@/lib/affiliate";
 import {
   guideTitle,
   guideDescription, metaTitle, metaDescription,
@@ -75,7 +76,7 @@ function ProductCard({ product, upgradeNum }: { product: UpgradeProduct; upgrade
             <h4 className="font-bold text-ink text-base leading-snug">{product.name}</h4>
           </div>
           <a
-            href={product.amazonUrl}
+            href={affiliateHref(product.amazonUrl)}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
             className="text-xs font-bold px-3 py-1.5 rounded-lg text-white whitespace-nowrap shrink-0"
@@ -398,7 +399,7 @@ export default async function DeskUpgradesUnder100Page() {
                       <a href={`#${row.id}`} className="font-semibold text-ink hover:text-brand transition-colors">{row.name}</a>
                     </td>
                     <td className="px-4 py-3">
-                      <a href={row.amazonUrl} target="_blank" rel="nofollow sponsored noopener noreferrer" className="text-xs font-semibold px-3 py-1.5 rounded-lg text-white whitespace-nowrap inline-block" style={{ background: "#FF9900" }}>
+                      <a href={affiliateHref(row.amazonUrl)} target="_blank" rel="nofollow sponsored noopener noreferrer" className="text-xs font-semibold px-3 py-1.5 rounded-lg text-white whitespace-nowrap inline-block" style={{ background: "#FF9900" }}>
                         Check price
                       </a>
                     </td>
@@ -451,7 +452,7 @@ export default async function DeskUpgradesUnder100Page() {
           <p className="text-base font-semibold text-ink mb-1">Browse all desk upgrade products on Amazon</p>
           <p className="text-sm text-ink-secondary mb-5">See current prices, deals, and Prime shipping options</p>
           <a
-            href="https://www.amazon.com/s?k=ergonomic+desk+upgrades&tag=theofficejournal-20"
+            href={amazonSearchHref("ergonomic desk upgrades")}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white transition-all hover:opacity-90"

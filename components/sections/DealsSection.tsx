@@ -5,6 +5,7 @@ import { Badge } from "@/components/ui/Badge";
 import { CTAButton } from "@/components/ui/CTAButton";
 import { CategoryIllustration } from "@/components/ui/CategoryIllustration";
 import { scoreToColor } from "@/lib/utils";
+import { affiliateHref } from "@/lib/affiliate";
 
 const CATEGORY_COLORS: Record<string, string> = {
   "desk-setup": "#7c9068",
@@ -107,7 +108,7 @@ export function DealsSection({ products }: DealsSectionProps) {
 
             {/* CTA */}
             <div className="mt-auto pt-3 border-t border-border flex flex-col gap-2.5">
-              <CTAButton href={product.amazonUrl} size="sm" fullWidth>
+              <CTAButton href={affiliateHref(product.amazonUrl)} size="sm" fullWidth>
                 Check on Amazon
               </CTAButton>
               <Link prefetch={false}

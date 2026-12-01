@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
 import { AtAGlance } from "@/components/product/AtAGlance";
+import { affiliateHref, amazonSearchHref } from "@/lib/affiliate";
 import {
   guideTitle,
   guideDescription,
@@ -37,7 +38,7 @@ function IdeaSection({ idea, flip }: { idea: MinimalIdea; flip: boolean }) {
       <div className={`flex flex-col ${flip ? "sm:flex-row-reverse" : "sm:flex-row"} gap-6 items-start`}>
         {/* Image */}
         <a
-          href={idea.amazonUrl}
+          href={affiliateHref(idea.amazonUrl)}
           target="_blank"
           rel="nofollow sponsored noopener noreferrer"
           className="shrink-0 w-full sm:w-60 h-52 rounded-2xl border border-border bg-gray-50 overflow-hidden hover:opacity-90 transition-opacity flex items-center justify-center"
@@ -74,7 +75,7 @@ function IdeaSection({ idea, flip }: { idea: MinimalIdea; flip: boolean }) {
                 <p className="text-xs text-ink-muted mt-0.5">Amazon Prime eligible</p>
               </div>
               <a
-                href={idea.amazonUrl}
+                href={affiliateHref(idea.amazonUrl)}
                 target="_blank"
                 rel="nofollow sponsored noopener noreferrer"
                 className="shrink-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold text-white hover:opacity-90 transition-opacity whitespace-nowrap"
@@ -97,7 +98,7 @@ function IdeaSection({ idea, flip }: { idea: MinimalIdea; flip: boolean }) {
                   </p>
                 </div>
                 <a
-                  href={idea.altProduct.amazonUrl}
+                  href={affiliateHref(idea.altProduct.amazonUrl)}
                   target="_blank"
                   rel="nofollow sponsored noopener noreferrer"
                   className="shrink-0 text-xs font-bold px-3 py-1.5 rounded-lg text-white whitespace-nowrap"
@@ -364,7 +365,7 @@ export default async function MinimalistDeskSetupPage() {
           <h2 className="text-xl font-bold text-white mb-2">Browse minimalist desk accessories on Amazon</h2>
           <p className="text-white/90 text-sm mb-5">All products are Prime-eligible. Every item on this list ships free.</p>
           <a
-            href="https://www.amazon.com/s?k=minimalist+desk+accessories&tag=theofficejournal-20"
+            href={amazonSearchHref("minimalist desk accessories")}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white font-bold text-sm hover:bg-gray-50 transition-colors"

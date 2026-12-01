@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
+import { affiliateHref, amazonSearchHref } from "@/lib/affiliate";
 import {
   guideTitle,
   guideDescription, metaTitle, metaDescription,
@@ -77,7 +78,7 @@ function LampCard({ lamp }: { lamp: ClipLamp }) {
             <div className="flex flex-col items-end gap-1.5 shrink-0">
               <ScoreChip score={lamp.score} />
               <a
-                href={lamp.amazonUrl}
+                href={affiliateHref(lamp.amazonUrl)}
                 target="_blank"
                 rel="nofollow sponsored noopener noreferrer"
                 className="text-xs font-bold px-3 py-1.5 rounded-lg text-white whitespace-nowrap"
@@ -245,7 +246,7 @@ export default async function BestClipOnDeskLampPage() {
                     <td className="px-4 py-3 text-ink-secondary text-sm">{item.badge}</td>
                     <td className="px-4 py-3 text-center"><ScoreChip score={item.score} /></td>
                     <td className="px-4 py-3">
-                      <a href={item.amazonUrl} target="_blank" rel="nofollow sponsored noopener noreferrer" className="text-xs font-semibold px-3 py-1.5 rounded-lg text-white whitespace-nowrap inline-block" style={{ background: "#FF9900" }}>
+                      <a href={affiliateHref(item.amazonUrl)} target="_blank" rel="nofollow sponsored noopener noreferrer" className="text-xs font-semibold px-3 py-1.5 rounded-lg text-white whitespace-nowrap inline-block" style={{ background: "#FF9900" }}>
                         Check price
                       </a>
                     </td>
@@ -398,7 +399,7 @@ export default async function BestClipOnDeskLampPage() {
           <p className="text-base font-semibold text-ink mb-1">Browse all clip-on desk lamps on Amazon</p>
           <p className="text-sm text-ink-secondary mb-5">See current prices, deals, and Prime shipping options</p>
           <a
-            href="https://www.amazon.com/s?k=clip+on+desk+lamp&tag=theofficejournal-20"
+            href={amazonSearchHref("clip on desk lamp")}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white transition-all hover:opacity-90"

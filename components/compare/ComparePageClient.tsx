@@ -8,6 +8,7 @@ import type { Category } from "@/data/categories";
 import { Badge } from "@/components/ui/Badge";
 import { CTAButton } from "@/components/ui/CTAButton";
 import { scoreToColor, scoreToBarColor } from "@/lib/utils";
+import { affiliateHref } from "@/lib/affiliate";
 
 type SortKey = "overall" | "valueForMoney" | "smallSpaceFit" | "buildQuality" | "easeOfUse";
 
@@ -252,7 +253,7 @@ function ComparePageInner({ products, categories, lockedCategorySlug }: Props) {
 
                   {/* CTA */}
                   <td className="px-4 py-4 text-center align-top">
-                    <CTAButton href={product.amazonUrl} size="sm">
+                    <CTAButton href={affiliateHref(product.amazonUrl)} size="sm">
                       Check price
                     </CTAButton>
                   </td>
@@ -381,7 +382,7 @@ function ProductCard({
             >
               Review →
             </Link>
-            <CTAButton href={product.amazonUrl} size="sm" variant="amazon">
+            <CTAButton href={affiliateHref(product.amazonUrl)} size="sm" variant="amazon">
               Buy
             </CTAButton>
           </div>

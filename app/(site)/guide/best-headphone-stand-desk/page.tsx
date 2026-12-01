@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
+import { affiliateHref, amazonSearchHref } from "@/lib/affiliate";
 import {
   guideTitle,
   guideDescription, metaTitle, metaDescription,
@@ -88,7 +89,7 @@ function StandCard({ stand }: { stand: HeadphoneStand }) {
             <div className="flex flex-col items-end gap-1.5 shrink-0">
               <ScoreChip score={stand.score} />
               <a
-                href={stand.amazonUrl}
+                href={affiliateHref(stand.amazonUrl)}
                 target="_blank"
                 rel="nofollow sponsored noopener noreferrer"
                 className="text-xs font-bold px-3 py-1.5 rounded-lg text-white whitespace-nowrap"
@@ -405,7 +406,7 @@ export default async function BestHeadphoneStandDeskPage() {
                     <td className="px-4 py-3 text-center"><ScoreChip score={s.score} /></td>
                     <td className="px-4 py-3">
                       <a
-                        href={s.amazonUrl}
+                        href={affiliateHref(s.amazonUrl)}
                         target="_blank"
                         rel="nofollow sponsored noopener noreferrer"
                         className="text-xs font-semibold px-3 py-1.5 rounded-lg text-white whitespace-nowrap inline-block"
@@ -542,7 +543,7 @@ export default async function BestHeadphoneStandDeskPage() {
           <p className="text-base font-semibold text-ink mb-1">Browse all headphone stands on Amazon</p>
           <p className="text-sm text-ink-secondary mb-5">See current prices, deals, and Prime shipping options</p>
           <a
-            href="https://www.amazon.com/s?k=headphone+stand+desk&tag=theofficejournal-20"
+            href={amazonSearchHref("headphone stand desk")}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white transition-all hover:opacity-90"

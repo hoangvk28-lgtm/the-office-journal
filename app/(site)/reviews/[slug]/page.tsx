@@ -17,6 +17,7 @@ import { getPublicProducts, getPublicProductBySlug, getPublicProductSlugs } from
 import { buildMetadata, SITE_URL } from "@/lib/seo";
 import { formatDate, scoreToColor, scoreToLabel } from "@/lib/utils";
 import { canonicalGuideHref } from "@/lib/migrated-silos";
+import { affiliateHref } from "@/lib/affiliate";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -281,7 +282,7 @@ export default async function ProductReviewPage({ params }: Props) {
 
               {/* CTA */}
               <div>
-                <CTAButton href={product.amazonUrl} size="lg" fullWidth>
+                <CTAButton href={affiliateHref(product.amazonUrl)} size="lg" fullWidth>
                   Check Price on Amazon
                 </CTAButton>
               </div>
@@ -707,7 +708,7 @@ export default async function ProductReviewPage({ params }: Props) {
               </span>
             </div>
           </div>
-          <CTAButton href={product.amazonUrl} size="lg">
+          <CTAButton href={affiliateHref(product.amazonUrl)} size="lg">
             Check Price on Amazon
           </CTAButton>
         </section>

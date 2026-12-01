@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
 import { AtAGlance } from "@/components/product/AtAGlance";
+import { affiliateHref, amazonSearchHref } from "@/lib/affiliate";
 import {
   guideTitle,
   guideDescription,
@@ -36,7 +37,7 @@ function IdeaSection({ idea, flip }: { idea: SetupIdea; flip: boolean }) {
       <div className={`flex flex-col ${flip ? "sm:flex-row-reverse" : "sm:flex-row"} gap-6 items-start`}>
         {/* Image */}
         <a
-          href={idea.amazonUrl}
+          href={affiliateHref(idea.amazonUrl)}
           target="_blank"
           rel="nofollow sponsored noopener noreferrer"
           className="shrink-0 w-full sm:w-64 h-52 rounded-2xl border border-border bg-gray-50 overflow-hidden hover:opacity-90 transition-opacity flex items-center justify-center"
@@ -76,7 +77,7 @@ function IdeaSection({ idea, flip }: { idea: SetupIdea; flip: boolean }) {
               <p className="text-xs text-ink-muted mt-0.5">Amazon Prime eligible</p>
             </div>
             <a
-              href={idea.amazonUrl}
+              href={affiliateHref(idea.amazonUrl)}
               target="_blank"
               rel="nofollow sponsored noopener noreferrer"
               className="shrink-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold text-white hover:opacity-90 transition-opacity whitespace-nowrap"
@@ -309,7 +310,7 @@ export default async function SmallDeskSetupPage() {
           <h2 className="text-xl font-bold text-white mb-2">Ready to upgrade your small desk?</h2>
           <p className="text-white/90 text-sm mb-5">All 15 products are available on Amazon with Prime shipping.</p>
           <a
-            href="https://www.amazon.com/?tag=theofficejournal-20"
+            href={amazonSearchHref("small desk setup")}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white font-bold text-sm hover:bg-gray-50 transition-colors"

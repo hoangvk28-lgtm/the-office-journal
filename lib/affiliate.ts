@@ -1,34 +1,101 @@
 ﻿export const AMAZON_TAG = "theofficejournal-20";
 
 /**
- * Central URL builder - swap out AMAZON_TAG once your Associates account is approved.
- * ASIN is the 10-character Amazon product identifier (e.g. "B076HCCQZQ").
+ * Canonical, UNTAGGED product URL for an ASIN (e.g. "B076HCCQZQ").
+ *
+ * The tracking tag is deliberately absent: it is attached server-side by
+ * functions/go/[[path]].ts. Stored data and client-component props therefore
+ * never carry a tagged URL, which matters because Next serializes those props
+ * into the inline RSC payload embedded in every HTML page - a tagged URL
+ * there would be crawlable even when the rendered href is already /go/.
+ *
+ * Use affiliateHrefForAsin() for anything rendered as an href.
  */
 export function buildAmazonUrl(asin: string): string {
-  return `https://www.amazon.com/dp/${asin}?tag=${AMAZON_TAG}`;
+  return `https://www.amazon.com/dp/${asin}`;
 }
 
 /**
- * Render-time guard for any Amazon URL that was stored (DB, seed data, admin
- * input) rather than built fresh via buildAmazonUrl(). Sets the `tag` query
- * param to the current AMAZON_TAG, replacing whatever tag (or none) was
- * already on the URL — never appending a second `tag=` param. Use this at
- * the point a stored amazonUrl/affiliateUrl is actually rendered as `href`,
- * so a stale or legacy tracking tag in stored data can never reach a live
- * link, and switching AMAZON_TAG only ever requires editing this file.
+ * Affiliate links are never emitted as bare amazon.com URLs. Every one is
+ * rendered as a same-origin `/go/...` path that the Cloudflare Pages Function
+ * in `functions/go/[[path]].ts` turns into a 302 redirect to the real tagged
+ * Amazon URL.
  *
- * Non-Amazon or unparseable URLs are returned unchanged.
+ * Why
+ * ---
+ * Rendering ~321,000 tagged amazon.com URLs across ~5,800 pages meant any
+ * crawler that follows outbound links registered thousands of Amazon
+ * Associates CLICKS with zero orders - the exact pattern Amazon flags as
+ * "invalid / artificially generated traffic". rel="nofollow sponsored" is
+ * only a hint, and a crawler that ignores it still costs a click.
+ *
+ * Routing through `/go/` does two things at once:
+ *  1. No affiliate URL appears in the HTML at all, so there is nothing for a
+ *     crawler to harvest. `/go/` is disallowed in robots.txt and the redirect
+ *     carries `X-Robots-Tag: noindex, nofollow`.
+ *  2. Every click now passes through our own infrastructure, where the
+ *     user-agent is logged. That turns "we believe those clicks were bots"
+ *     into a per-click record we can actually show Amazon if asked.
  */
-export function withAmazonTag(url: string): string {
+export const AFFILIATE_PREFIX = "/go";
+
+/** Amazon ASINs are exactly 10 uppercase alphanumerics. */
+const ASIN_RE = /^[A-Z0-9]{10}$/;
+
+/**
+ * Convert an Amazon URL into its same-origin `/go/...` equivalent.
+ *
+ * Only the two shapes this site actually links to are mapped:
+ *   https://www.amazon.com/dp/<ASIN>?...   ->  /go/dp/<ASIN>
+ *   https://www.amazon.com/s?k=<query>     ->  /go/s?k=<query>
+ *
+ * The tracking tag is deliberately NOT carried in the path - the Function
+ * attaches it server-side, so the tag never appears in any served HTML and
+ * rotating it later means editing AMAZON_TAG alone.
+ *
+ * Anything else (a non-Amazon URL, an unparseable string, an Amazon URL in a
+ * shape we do not map) is returned unchanged, so a stray link degrades to its
+ * previous direct-link behaviour rather than breaking.
+ */
+export function affiliateHref(url: string): string {
   if (!url) return url;
   try {
     const parsed = new URL(url);
     if (!/(^|\.)amazon\.[a-z.]+$/i.test(parsed.hostname)) return url;
-    parsed.searchParams.set("tag", AMAZON_TAG);
-    return parsed.toString();
+
+    const dp = parsed.pathname.match(/\/(?:dp|gp\/product)\/([A-Za-z0-9]{10})/);
+    if (dp && ASIN_RE.test(dp[1].toUpperCase())) {
+      return `${AFFILIATE_PREFIX}/dp/${dp[1].toUpperCase()}`;
+    }
+
+    if (parsed.pathname === "/s") {
+      const k = parsed.searchParams.get("k");
+      if (k) return `${AFFILIATE_PREFIX}/s?k=${encodeURIComponent(k)}`;
+    }
+
+    return url;
   } catch {
     return url;
   }
+}
+
+/** `/go/` link for an Amazon keyword search, built from the raw query text. */
+export function amazonSearchHref(query: string): string {
+  return `${AFFILIATE_PREFIX}/s?k=${encodeURIComponent(query)}`;
+}
+
+/** `/go/` link for a known ASIN. */
+export function affiliateHrefForAsin(asin: string): string {
+  return `${AFFILIATE_PREFIX}/dp/${asin.toUpperCase()}`;
+}
+
+/**
+ * Historical name, kept so the existing call sites that render a stored
+ * amazonUrl/affiliateUrl keep working. It no longer appends a tag - it now
+ * routes through `/go/`, where the tag is applied server-side.
+ */
+export function withAmazonTag(url: string): string {
+  return affiliateHref(url);
 }
 
 export const DISCLOSURE_SHORT =

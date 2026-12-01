@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
 import { AtAGlance } from "@/components/product/AtAGlance";
+import { affiliateHref, amazonSearchHref } from "@/lib/affiliate";
 import {
   guideTitle,
   guideDescription,
@@ -51,7 +52,7 @@ function ProductCard({ product }: { product: ErgoProduct }) {
       <div className="flex flex-col sm:flex-row gap-5 p-5">
         {/* Image */}
         <a
-          href={product.amazonUrl}
+          href={affiliateHref(product.amazonUrl)}
           target="_blank"
           rel="nofollow sponsored noopener noreferrer"
           className="shrink-0 flex items-center justify-center w-full sm:w-52 h-44 rounded-xl border border-border bg-gray-50 overflow-hidden hover:opacity-90 transition-opacity"
@@ -70,7 +71,7 @@ function ProductCard({ product }: { product: ErgoProduct }) {
         <div className="flex-1 min-w-0 flex flex-col gap-3">
           <div>
             <a
-              href={product.amazonUrl}
+              href={affiliateHref(product.amazonUrl)}
               target="_blank"
               rel="nofollow sponsored noopener noreferrer"
               className="font-bold text-ink text-base leading-snug hover:text-brand transition-colors"
@@ -120,7 +121,7 @@ function ProductCard({ product }: { product: ErgoProduct }) {
               <span className="font-semibold text-ink">Skip if:</span> {product.skipIf}
             </p>
             <a
-              href={product.amazonUrl}
+              href={affiliateHref(product.amazonUrl)}
               target="_blank"
               rel="nofollow sponsored noopener noreferrer"
               className="shrink-0 inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-bold text-white hover:opacity-90 transition-opacity whitespace-nowrap"
@@ -520,7 +521,7 @@ export default async function ErgonomicDeskSetupPage() {
                     </td>
                     <td className="px-4 py-3">
                       <a
-                        href={p.amazonUrl}
+                        href={affiliateHref(p.amazonUrl)}
                         target="_blank"
                         rel="nofollow sponsored noopener noreferrer"
                         className="text-xs font-bold px-3 py-1.5 rounded-lg text-white whitespace-nowrap inline-block"
@@ -602,7 +603,7 @@ export default async function ErgonomicDeskSetupPage() {
           <h2 className="text-xl font-bold text-white mb-2">Browse ergonomic desk accessories on Amazon</h2>
           <p className="text-white/90 text-sm mb-5">All products are Prime-eligible with free delivery.</p>
           <a
-            href="https://www.amazon.com/s?k=ergonomic+desk+accessories&tag=theofficejournal-20"
+            href={amazonSearchHref("ergonomic desk accessories")}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white font-bold text-sm hover:bg-gray-50 transition-colors"

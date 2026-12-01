@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
+import { affiliateHref, amazonSearchHref } from "@/lib/affiliate";
 import {
   guideTitle,
   guideDescription,
@@ -40,7 +41,7 @@ function ProductSection({ product }: { product: GamingHeadset }) {
       <div className="rounded-2xl border border-border bg-white overflow-hidden shadow-card">
         <div className="flex flex-col sm:flex-row gap-5 p-5">
           <a
-            href={product.amazonUrl}
+            href={affiliateHref(product.amazonUrl)}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
             className="shrink-0 flex items-center justify-center w-full sm:w-60 h-52 rounded-xl border border-border bg-gray-50 overflow-hidden hover:opacity-90 transition-opacity"
@@ -85,7 +86,7 @@ function ProductSection({ product }: { product: GamingHeadset }) {
               <span className="font-semibold text-ink">Skip if:</span> {product.skipIf}
             </p>
             <a
-              href={product.amazonUrl}
+              href={affiliateHref(product.amazonUrl)}
               target="_blank"
               rel="nofollow sponsored noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold text-white hover:opacity-90 transition-opacity w-fit mt-auto"
@@ -399,7 +400,7 @@ export default async function BestHeadphonesForGamingPage() {
           <h2 className="text-xl font-bold text-white mb-2">Browse gaming headsets on Amazon</h2>
           <p className="text-white/90 text-sm mb-5">All Prime-eligible. PC, PS5, and multi-platform options.</p>
           <a
-            href="https://www.amazon.com/s?k=gaming+headset+wireless+2024&tag=theofficejournal-20"
+            href={amazonSearchHref("gaming headset wireless 2024")}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white font-bold text-sm hover:bg-gray-50 transition-colors"

@@ -5,6 +5,7 @@ import { Container } from "@/components/layout/Container";
 import { AtAGlance } from "@/components/product/AtAGlance";
 import { ProductReviewCard } from "@/components/product/ProductReviewCard";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
+import { amazonSearchHref } from "@/lib/affiliate";
 import {
   guideTitle,
   guideDescription, metaTitle, metaDescription,
@@ -282,7 +283,7 @@ export default async function BestTabletStandsPage() {
           <p className="text-base font-semibold text-ink mb-1">Browse all tablet stands on Amazon</p>
           <p className="text-sm text-ink-secondary mb-5">See current prices, deals, and Prime shipping options</p>
           <a
-            href="https://www.amazon.com/s?k=tablet+stands&tag=theofficejournal-20"
+            href={amazonSearchHref("tablet stands")}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white transition-all hover:opacity-90"

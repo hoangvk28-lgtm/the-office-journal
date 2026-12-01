@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
 import { AtAGlance } from "@/components/product/AtAGlance";
+import { affiliateHref, amazonSearchHref } from "@/lib/affiliate";
 import {
   guideTitle,
   guideDescription,
@@ -45,7 +46,7 @@ function ProductSection({ product }: { product: WirelessProduct }) {
         <div className="flex flex-col sm:flex-row gap-5 p-5">
           {/* Image */}
           <a
-            href={product.amazonUrl}
+            href={affiliateHref(product.amazonUrl)}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
             className="shrink-0 flex items-center justify-center w-full sm:w-60 h-52 rounded-xl border border-border bg-gray-50 overflow-hidden hover:opacity-90 transition-opacity"
@@ -70,7 +71,7 @@ function ProductSection({ product }: { product: WirelessProduct }) {
             ))}
 
             <a
-              href={product.amazonUrl}
+              href={affiliateHref(product.amazonUrl)}
               target="_blank"
               rel="nofollow sponsored noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold text-white hover:opacity-90 transition-opacity w-fit mt-auto"
@@ -211,7 +212,7 @@ export default async function BestWirelessChargingStationsPage() {
                     <td className="px-4 py-3 text-ink-secondary text-xs hidden sm:table-cell">{p.standard}</td>
                     <td className="px-4 py-3 text-ink-secondary text-xs hidden sm:table-cell">{p.devices}</td>
                     <td className="px-4 py-3">
-                      <a href={p.amazonUrl} target="_blank" rel="nofollow sponsored noopener noreferrer" className="text-xs font-bold px-3 py-1.5 rounded-lg text-white whitespace-nowrap inline-block" style={{ background: "#FF9900" }}>Check price</a>
+                      <a href={affiliateHref(p.amazonUrl)} target="_blank" rel="nofollow sponsored noopener noreferrer" className="text-xs font-bold px-3 py-1.5 rounded-lg text-white whitespace-nowrap inline-block" style={{ background: "#FF9900" }}>Check price</a>
                     </td>
                   </tr>
                 ))}
@@ -508,7 +509,7 @@ export default async function BestWirelessChargingStationsPage() {
           <h2 className="text-xl font-bold text-white mb-2">Browse wireless desk chargers on Amazon</h2>
           <p className="text-white/90 text-sm mb-5">Qi2, MagSafe, and 3-in-1 options -- all Prime-eligible.</p>
           <a
-            href="https://www.amazon.com/s?k=wireless+charging+station+desk&tag=theofficejournal-20"
+            href={amazonSearchHref("wireless charging station desk")}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white font-bold text-sm hover:bg-gray-50 transition-colors"

@@ -6,6 +6,7 @@ import { CTAButton } from "@/components/ui/CTAButton";
 import { ScoreBar } from "@/components/ui/ScoreBar";
 import { scoreToColor } from "@/lib/utils";
 import { CategoryIllustration } from "@/components/ui/CategoryIllustration";
+import { affiliateHref } from "@/lib/affiliate";
 
 const CATEGORY_COLORS: Record<string, string> = {
   "desk-setup": "#7c9068",
@@ -138,7 +139,7 @@ export function ProductPick({ product, pickLabel, rank, lastUpdated }: ProductPi
 
           {/* CTA row */}
           <div className="flex flex-wrap items-center gap-3 pt-2">
-            <CTAButton href={product.amazonUrl} size="lg">
+            <CTAButton href={affiliateHref(product.amazonUrl)} size="lg">
               Check Price on Amazon
             </CTAButton>
             <Link prefetch={false}

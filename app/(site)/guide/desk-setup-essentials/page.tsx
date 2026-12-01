@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
 import { AtAGlance } from "@/components/product/AtAGlance";
+import { affiliateHref, amazonSearchHref } from "@/lib/affiliate";
 import {
   guideTitle, metaTitle, guideDescription, metaDescription,
   lastUpdated, readTime, heroImage as fallbackHeroImage,
@@ -30,7 +31,7 @@ function ItemSection({ item }: { item: EssentialItem }) {
             {item.number}
           </span>
           <div className="flex-1 min-w-0">
-            <a href={item.amazonUrl} target="_blank" rel="nofollow sponsored noopener noreferrer"
+            <a href={affiliateHref(item.amazonUrl)} target="_blank" rel="nofollow sponsored noopener noreferrer"
               className="font-bold text-ink text-base leading-tight hover:text-brand transition-colors">
               {item.name}
             </a>
@@ -41,7 +42,7 @@ function ItemSection({ item }: { item: EssentialItem }) {
         <div className="p-5">
           <div className="flex flex-col sm:flex-row gap-5 mb-5">
             {/* Image */}
-            <a href={item.amazonUrl} target="_blank" rel="nofollow sponsored noopener noreferrer"
+            <a href={affiliateHref(item.amazonUrl)} target="_blank" rel="nofollow sponsored noopener noreferrer"
               className="shrink-0 flex items-center justify-center w-full sm:w-64 h-56 rounded-xl border border-border bg-gray-50 overflow-hidden hover:opacity-90 transition-opacity">
               <Image src={item.imageUrl} alt={item.name} width={240} height={200}
                 className="object-contain w-full h-full p-3" unoptimized />
@@ -73,7 +74,7 @@ function ItemSection({ item }: { item: EssentialItem }) {
               </div>
 
               {/* CTA */}
-              <a href={item.amazonUrl} target="_blank" rel="nofollow sponsored noopener noreferrer"
+              <a href={affiliateHref(item.amazonUrl)} target="_blank" rel="nofollow sponsored noopener noreferrer"
                 className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold text-white hover:opacity-90 transition-opacity mt-auto"
                 style={{ background: "#FF9900" }}>
                 <svg className="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor">
@@ -90,13 +91,13 @@ function ItemSection({ item }: { item: EssentialItem }) {
               <p className="text-xs font-bold text-ink uppercase tracking-wide mb-2">Budget Alternative</p>
               <div className="flex items-center justify-between gap-3 p-3 rounded-xl bg-gray-50 border border-border">
                 <div className="flex-1 min-w-0">
-                  <a href={item.budgetAlt.amazonUrl} target="_blank" rel="nofollow sponsored noopener noreferrer"
+                  <a href={affiliateHref(item.budgetAlt.amazonUrl)} target="_blank" rel="nofollow sponsored noopener noreferrer"
                     className="text-sm font-semibold text-ink hover:text-brand transition-colors">
                     {item.budgetAlt.name}
                   </a>
                   <p className="text-xs text-ink-muted mt-0.5">{item.budgetAlt.why}</p>
                 </div>
-                <a href={item.budgetAlt.amazonUrl} target="_blank" rel="nofollow sponsored noopener noreferrer"
+                <a href={affiliateHref(item.budgetAlt.amazonUrl)} target="_blank" rel="nofollow sponsored noopener noreferrer"
                   className="shrink-0 text-xs font-bold px-3 py-1.5 rounded-lg text-white whitespace-nowrap"
                   style={{ background: "#FF9900" }}>
                   Check price
@@ -257,7 +258,7 @@ export default async function DeskSetupEssentialsPage() {
                     </td>
                     <td className="px-4 py-2.5 text-ink-secondary hidden sm:table-cell">{item.category}</td>
                     <td className="px-4 py-2.5">
-                      <a href={item.amazonUrl} target="_blank" rel="nofollow sponsored noopener noreferrer"
+                      <a href={affiliateHref(item.amazonUrl)} target="_blank" rel="nofollow sponsored noopener noreferrer"
                         className="text-xs font-semibold px-3 py-1.5 rounded-lg text-white whitespace-nowrap inline-block" style={{ background: "#FF9900" }}>
                         Check price
                       </a>
@@ -329,7 +330,7 @@ export default async function DeskSetupEssentialsPage() {
         <div className="my-10 p-8 rounded-2xl flex flex-col items-center text-center" style={{ background: "linear-gradient(135deg, #fff7ed, #fff3e0)", border: "1px solid #fed7aa" }}>
           <p className="text-base font-semibold text-ink mb-1">Browse all desk setup essentials on Amazon</p>
           <p className="text-sm text-ink-secondary mb-5">See current prices, deals, and Prime shipping options</p>
-          <a href="https://www.amazon.com/s?k=desk+setup+essentials&tag=theofficejournal-20" target="_blank" rel="nofollow sponsored noopener noreferrer"
+          <a href={amazonSearchHref("desk setup essentials")} target="_blank" rel="nofollow sponsored noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white hover:opacity-90 transition-opacity" style={{ background: "#FF9900" }}>
             <svg className="w-4 h-4 shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
               <path d="M12.26 18.36C9.18 20.34 4.76 21.38 1 20.16c-.38-.13-.33-.44.08-.35 3.47.67 7.77-.07 10.6-1.82.47-.27.87.17.58.37zm1.06-1.17c-.43-.56-2.85-.27-3.94-.13-.33.04-.38-.25-.08-.46 1.93-1.36 5.1-.97 5.47-.51.37.46-.1 3.63-1.91 5.14-.28.23-.54.11-.42-.2.41-.98 1.32-3.28.88-3.84z" />

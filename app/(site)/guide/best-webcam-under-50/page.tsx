@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
+import { affiliateHref } from "@/lib/affiliate";
 import {
   guideTitle, guideDescription, metaTitle, metaDescription, readTime,
   heroImage as fallbackHeroImage, products, atAGlanceItems,
@@ -46,7 +47,7 @@ function WebcamSection({ cam }: { cam: BudgetWebcam }) {
       <div className="rounded-2xl border border-border bg-white overflow-hidden shadow-card">
         <div className="flex flex-col sm:flex-row gap-5 p-5">
           <a
-            href={cam.amazonUrl}
+            href={affiliateHref(cam.amazonUrl)}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
             className="shrink-0 flex items-center justify-center w-full sm:w-56 h-48 rounded-xl border border-border bg-gray-50 overflow-hidden hover:opacity-90 transition-opacity"
@@ -89,7 +90,7 @@ function WebcamSection({ cam }: { cam: BudgetWebcam }) {
             <p className="text-sm text-ink-secondary leading-relaxed">{cam.bodyParagraph}</p>
 
             <a
-              href={cam.amazonUrl}
+              href={affiliateHref(cam.amazonUrl)}
               target="_blank"
               rel="nofollow sponsored noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold text-white hover:opacity-90 transition-opacity w-fit mt-auto"
@@ -296,7 +297,7 @@ export default async function BestWebcamUnder50Page() {
                     </td>
                     <td className="px-4 py-3">
                       <a
-                        href={p.amazonUrl}
+                        href={affiliateHref(p.amazonUrl)}
                         target="_blank"
                         rel="nofollow sponsored noopener noreferrer"
                         className="text-xs font-bold px-3 py-1.5 rounded-lg text-white whitespace-nowrap inline-block"

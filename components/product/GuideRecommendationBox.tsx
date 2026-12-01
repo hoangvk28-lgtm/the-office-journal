@@ -3,6 +3,7 @@ import type { Product } from "@/data/products";
 import { Badge } from "@/components/ui/Badge";
 import { CTAButton } from "@/components/ui/CTAButton";
 import { scoreToColor } from "@/lib/utils";
+import { affiliateHref } from "@/lib/affiliate";
 
 interface GuideRecommendationBoxProps {
   picks: Product[];
@@ -67,7 +68,7 @@ export function GuideRecommendationBox({ picks }: GuideRecommendationBoxProps) {
               )}
 
               <div className="flex flex-wrap items-center gap-3">
-                <CTAButton href={product.amazonUrl} size="sm">
+                <CTAButton href={affiliateHref(product.amazonUrl)} size="sm">
                   Check Price on Amazon
                 </CTAButton>
                 <div className="flex items-center gap-2">

@@ -1,30 +1,34 @@
-import { AMAZON_TAG as TAG } from "@/lib/affiliate";
+import { amazonSearchHref } from "@/lib/affiliate";
+
+// Values are same-origin `/go/s?k=...` paths, not amazon.com URLs - see the
+// comment on affiliateHref() in lib/affiliate.ts for why no affiliate URL is
+// allowed to appear in served HTML.
 
 export const amazonSearchLinks: Record<string, string> = {
-  "desk-setup":         `https://www.amazon.com/s?k=desk+setup+essentials&tag=${TAG}`,
-  "dorm-essentials":    `https://www.amazon.com/s?k=dorm+room+essentials&tag=${TAG}`,
-  "small-room-storage": `https://www.amazon.com/s?k=small+room+storage&tag=${TAG}`,
-  "compact-home-office":`https://www.amazon.com/s?k=compact+home+office+setup&tag=${TAG}`,
-  "budget-finds":       `https://www.amazon.com/s?k=budget+desk+accessories&tag=${TAG}`,
-  "desk-lamps":         `https://www.amazon.com/s?k=desk+lamp+for+small+desk&tag=${TAG}`,
-  "monitor-stands":     `https://www.amazon.com/s?k=monitor+stand+for+desk&tag=${TAG}`,
-  "laptop-stands":      `https://www.amazon.com/s?k=foldable+laptop+stand&tag=${TAG}`,
-  "cable-management":   `https://www.amazon.com/s?k=cable+management+for+desk&tag=${TAG}`,
-  "under-bed-storage":  `https://www.amazon.com/s?k=under+bed+storage+bins&tag=${TAG}`,
-  "bedside-caddies":    `https://www.amazon.com/s?k=bedside+caddy&tag=${TAG}`,
-  "monitor-stands-small-desks": `https://www.amazon.com/s?k=monitor+stand+for+desk&tag=${TAG}`,
-  "laptop-stands-small-desks":  `https://www.amazon.com/s?k=foldable+laptop+stand&tag=${TAG}`,
-  "desk-lamps-small-desks":     `https://www.amazon.com/s?k=desk+lamp+for+small+desk&tag=${TAG}`,
-  "cable-management-dorm":      `https://www.amazon.com/s?k=cable+management+for+desk&tag=${TAG}`,
-  "under-bed-storage-small-rooms": `https://www.amazon.com/s?k=under+bed+storage+bins&tag=${TAG}`,
-  "bedside-caddies-students":   `https://www.amazon.com/s?k=bedside+caddy&tag=${TAG}`,
+  "desk-setup":         amazonSearchHref("desk setup essentials"),
+  "dorm-essentials":    amazonSearchHref("dorm room essentials"),
+  "small-room-storage": amazonSearchHref("small room storage"),
+  "compact-home-office":amazonSearchHref("compact home office setup"),
+  "budget-finds":       amazonSearchHref("budget desk accessories"),
+  "desk-lamps":         amazonSearchHref("desk lamp for small desk"),
+  "monitor-stands":     amazonSearchHref("monitor stand for desk"),
+  "laptop-stands":      amazonSearchHref("foldable laptop stand"),
+  "cable-management":   amazonSearchHref("cable management for desk"),
+  "under-bed-storage":  amazonSearchHref("under bed storage bins"),
+  "bedside-caddies":    amazonSearchHref("bedside caddy"),
+  "monitor-stands-small-desks": amazonSearchHref("monitor stand for desk"),
+  "laptop-stands-small-desks":  amazonSearchHref("foldable laptop stand"),
+  "desk-lamps-small-desks":     amazonSearchHref("desk lamp for small desk"),
+  "cable-management-dorm":      amazonSearchHref("cable management for desk"),
+  "under-bed-storage-small-rooms": amazonSearchHref("under bed storage bins"),
+  "bedside-caddies-students":   amazonSearchHref("bedside caddy"),
 };
 
 export const heroChipLinks = [
-  { label: "Desk Lamps",       href: `https://www.amazon.com/s?k=desk+lamps&tag=${TAG}` },
-  { label: "Monitor Stands",   href: `https://www.amazon.com/s?k=monitor+stand&tag=${TAG}` },
-  { label: "Laptop Stands",    href: `https://www.amazon.com/s?k=laptop+stand&tag=${TAG}` },
-  { label: "Under-Bed Storage",href: `https://www.amazon.com/s?k=under+bed+storage&tag=${TAG}` },
-  { label: "Cable Management", href: `https://www.amazon.com/s?k=cable+management&tag=${TAG}` },
-  { label: "Bedside Caddies",  href: `https://www.amazon.com/s?k=bedside+caddy&tag=${TAG}` },
+  { label: "Desk Lamps",       href: amazonSearchHref("desk lamps") },
+  { label: "Monitor Stands",   href: amazonSearchHref("monitor stand") },
+  { label: "Laptop Stands",    href: amazonSearchHref("laptop stand") },
+  { label: "Under-Bed Storage",href: amazonSearchHref("under bed storage") },
+  { label: "Cable Management", href: amazonSearchHref("cable management") },
+  { label: "Bedside Caddies",  href: amazonSearchHref("bedside caddy") },
 ];

@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { buildMetadata } from "@/lib/seo";
+import { affiliateHref } from "@/lib/affiliate";
 import {
   compareTitle,
   compareDescription,
@@ -88,7 +89,7 @@ function PickCard({ pick }: { pick: ComparePick }) {
             <div className="flex flex-col items-end gap-1.5 shrink-0">
               <ScoreChip score={pick.score} />
               <a
-                href={pick.amazonUrl}
+                href={affiliateHref(pick.amazonUrl)}
                 target="_blank"
                 rel="nofollow sponsored noopener noreferrer"
                 className="text-xs font-bold px-3 py-1.5 rounded-lg text-white whitespace-nowrap"
@@ -439,7 +440,7 @@ export default function MonitorStandVsArmPage() {
                 </div>
                 <div className="sm:w-28 sm:shrink-0 flex flex-col items-center gap-2">
                   <Image src={dualArmPick.imageUrl} alt={dualArmPick.name} width={112} height={80} className="w-full h-20 object-contain rounded-lg bg-gray-50" unoptimized />
-                  <a href={dualArmPick.amazonUrl} target="_blank" rel="nofollow sponsored noopener noreferrer" className="text-xs font-bold px-3 py-1.5 rounded-lg text-white w-full text-center" style={{ background: "#FF9900" }}>
+                  <a href={affiliateHref(dualArmPick.amazonUrl)} target="_blank" rel="nofollow sponsored noopener noreferrer" className="text-xs font-bold px-3 py-1.5 rounded-lg text-white w-full text-center" style={{ background: "#FF9900" }}>
                     View Dual Arm
                   </a>
                 </div>

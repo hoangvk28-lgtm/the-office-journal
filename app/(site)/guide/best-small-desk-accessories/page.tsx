@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Container } from "@/components/layout/Container";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
+import { affiliateHref, amazonSearchHref } from "@/lib/affiliate";
 import {
   guideTitle,
   guideDescription, metaTitle, metaDescription,
@@ -136,7 +137,7 @@ export default async function BestSmallDeskAccessoriesPage() {
                     <p className="text-xs text-ink-muted mt-0.5">{item.footprint}</p>
                   </div>
                   <a
-                    href={item.amazonUrl}
+                    href={affiliateHref(item.amazonUrl)}
                     target="_blank"
                     rel="nofollow sponsored noopener noreferrer"
                     className="text-[11px] font-semibold px-2.5 py-1.5 rounded-lg text-white shrink-0 whitespace-nowrap"
@@ -283,7 +284,7 @@ export default async function BestSmallDeskAccessoriesPage() {
                               </div>
                             </div>
                             <a
-                              href={item.amazonUrl}
+                              href={affiliateHref(item.amazonUrl)}
                               target="_blank"
                               rel="nofollow sponsored noopener noreferrer"
                               className="text-xs font-bold px-3 py-2 rounded-lg text-white whitespace-nowrap inline-block"
@@ -376,7 +377,7 @@ export default async function BestSmallDeskAccessoriesPage() {
                     </td>
                     <td className="px-4 py-3">
                       <a
-                        href={item.amazonUrl}
+                        href={affiliateHref(item.amazonUrl)}
                         target="_blank"
                         rel="nofollow sponsored noopener noreferrer"
                         className="text-xs font-semibold px-3 py-1.5 rounded-lg text-white whitespace-nowrap inline-block"
@@ -462,7 +463,7 @@ export default async function BestSmallDeskAccessoriesPage() {
           <p className="text-base font-semibold text-ink mb-1">Browse all small desk accessories on Amazon</p>
           <p className="text-sm text-ink-secondary mb-5">See current prices, deals, and Prime shipping options</p>
           <a
-            href="https://www.amazon.com/s?k=small+desk+accessories&tag=theofficejournal-20"
+            href={amazonSearchHref("small desk accessories")}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white transition-all hover:opacity-90"

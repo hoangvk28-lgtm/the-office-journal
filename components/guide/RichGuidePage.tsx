@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { SITE_NAME, SITE_URL } from "@/lib/seo";
-import { AMAZON_TAG } from "@/lib/affiliate";
+import { amazonSearchHref } from "@/lib/affiliate";
 import { formatDate } from "@/lib/utils";
 import { getGuideBySlug } from "@/lib/helpers";
 import { canonicalGuidePath, siloForGuide } from "@/lib/migrated-silos";
@@ -76,9 +76,12 @@ function toBreadcrumbTitle(guideTitle: string) {
   return guideTitle.replace(/^\d+\s+/, "").replace(/\s+in\s+2026$/i, "");
 }
 
+// Returns plain, UNENCODED search text. amazonSearchHref() does the
+// encoding, so returning "+"-joined text here would double-encode it into
+// literal %2B characters in the query.
 function toAmazonSearchQuery(mainKeyword: string | undefined, slug: string) {
   const kw = mainKeyword || slug.replace(/^best-/, "").replace(/-/g, " ");
-  return kw.replace(/\s+/g, "+");
+  return kw.replace(/\s+/g, " ").trim();
 }
 
 function GuidePhotoFigure({ photo }: { photo: GuidePhoto }) {
@@ -392,9 +395,9 @@ export function RichGuidePage(props: RichGuidePageProps) {
                   )}
                   <p className="mt-4 text-[0.9375rem]">
                     <a
-                      href={`https://www.amazon.com/s?k=${amazonQuery}&tag=${AMAZON_TAG}`}
+                      href={amazonSearchHref(amazonQuery)}
                       target="_blank"
-                      rel="noopener noreferrer sponsored"
+                      rel="nofollow sponsored noopener noreferrer"
                       className="!text-ink underline decoration-border-dark underline-offset-4 hover:decoration-ink"
                     >
                       Browse all {productNounPlural.toLowerCase()} on Amazon

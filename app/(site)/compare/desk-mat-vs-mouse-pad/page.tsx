@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { buildMetadata } from "@/lib/seo";
+import { affiliateHref } from "@/lib/affiliate";
 import {
   compareTitle,
   compareDescription,
@@ -86,7 +87,7 @@ function PickCard({ pick }: { pick: ComparePick }) {
             <div className="flex flex-col items-end gap-1.5 shrink-0">
               <ScoreChip score={pick.score} />
               <a
-                href={pick.amazonUrl}
+                href={affiliateHref(pick.amazonUrl)}
                 target="_blank"
                 rel="nofollow sponsored noopener noreferrer"
                 className="text-xs font-bold px-3 py-1.5 rounded-lg text-white whitespace-nowrap"
@@ -365,7 +366,7 @@ export default function DeskMatVsMousePadPage() {
                       )}
                       {product && (
                         <a
-                          href={product.amazonUrl}
+                          href={affiliateHref(product.amazonUrl)}
                           target="_blank"
                           rel="nofollow sponsored noopener noreferrer"
                           className="inline-block mt-3 text-xs font-bold px-4 py-2 rounded-lg text-white"

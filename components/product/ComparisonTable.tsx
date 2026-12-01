@@ -3,6 +3,7 @@ import type { Product, ProductScore } from "@/data/products";
 import { Badge } from "@/components/ui/Badge";
 import { CTAButton } from "@/components/ui/CTAButton";
 import { scoreToColor } from "@/lib/utils";
+import { affiliateHref } from "@/lib/affiliate";
 
 interface ComparisonTableProps {
   products: Product[];
@@ -83,7 +84,7 @@ export function ComparisonTable({ products, showSpecs = false }: ComparisonTable
             <td className="px-4 py-4 text-ink-secondary font-medium">Buy</td>
             {products.map((p) => (
               <td key={p.id} className="px-4 py-4 text-center">
-                <CTAButton href={p.amazonUrl} size="sm">
+                <CTAButton href={affiliateHref(p.amazonUrl)} size="sm">
                   Amazon →
                 </CTAButton>
               </td>

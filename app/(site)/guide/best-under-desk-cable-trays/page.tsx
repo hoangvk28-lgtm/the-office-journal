@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Container } from "@/components/layout/Container";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
+import { affiliateHref } from "@/lib/affiliate";
 import {
   guideTitle,
   guideDescription, metaTitle, metaDescription,
@@ -66,7 +67,7 @@ function TrayCard({ tray }: { tray: CableTray }) {
               {tray.score.toFixed(1)}
             </span>
             <a
-              href={tray.amazonUrl}
+              href={affiliateHref(tray.amazonUrl)}
               target="_blank"
               rel="nofollow sponsored noopener noreferrer"
               className="text-xs font-bold px-3 py-1.5 rounded-lg text-white whitespace-nowrap"

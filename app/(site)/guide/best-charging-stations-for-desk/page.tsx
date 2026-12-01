@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
 import { AtAGlance } from "@/components/product/AtAGlance";
+import { affiliateHref, amazonSearchHref } from "@/lib/affiliate";
 import {
   guideTitle,
   guideDescription,
@@ -46,7 +47,7 @@ function ProductSection({ product }: { product: ChargingProduct }) {
         <div className="flex flex-col sm:flex-row gap-5 p-5">
           {/* Image */}
           <a
-            href={product.amazonUrl}
+            href={affiliateHref(product.amazonUrl)}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
             className="shrink-0 flex items-center justify-center w-full sm:w-64 h-56 rounded-xl border border-border bg-gray-50 overflow-hidden hover:opacity-90 transition-opacity"
@@ -74,7 +75,7 @@ function ProductSection({ product }: { product: ChargingProduct }) {
 
             {/* CTA */}
             <a
-              href={product.amazonUrl}
+              href={affiliateHref(product.amazonUrl)}
               target="_blank"
               rel="nofollow sponsored noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold text-white hover:opacity-90 transition-opacity w-fit mt-auto"
@@ -227,7 +228,7 @@ export default async function BestChargingStationsForDeskPage() {
                     <td className="px-4 py-3 font-semibold text-ink">{p.name}</td>
                     <td className="px-4 py-3 text-ink-secondary hidden sm:table-cell text-xs">{p.ports}</td>
                     <td className="px-4 py-3">
-                      <a href={p.amazonUrl} target="_blank" rel="nofollow sponsored noopener noreferrer" className="text-xs font-bold px-3 py-1.5 rounded-lg text-white whitespace-nowrap inline-block" style={{ background: "#FF9900" }}>
+                      <a href={affiliateHref(p.amazonUrl)} target="_blank" rel="nofollow sponsored noopener noreferrer" className="text-xs font-bold px-3 py-1.5 rounded-lg text-white whitespace-nowrap inline-block" style={{ background: "#FF9900" }}>
                         Check price
                       </a>
                     </td>
@@ -562,7 +563,7 @@ export default async function BestChargingStationsForDeskPage() {
           <h2 className="text-xl font-bold text-white mb-2">Browse desk charging stations on Amazon</h2>
           <p className="text-white/90 text-sm mb-5">All products are Prime-eligible with free delivery.</p>
           <a
-            href="https://www.amazon.com/s?k=desk+charging+station&tag=theofficejournal-20"
+            href={amazonSearchHref("desk charging station")}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white font-bold text-sm hover:bg-gray-50 transition-colors"

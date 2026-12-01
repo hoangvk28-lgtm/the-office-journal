@@ -3,6 +3,7 @@ import type { Product } from "@/data/products";
 import { Badge } from "@/components/ui/Badge";
 import { CTAButton } from "@/components/ui/CTAButton";
 import { scoreToColor } from "@/lib/utils";
+import { affiliateHref } from "@/lib/affiliate";
 
 interface GuideComparisonTableProps {
   products: Product[];
@@ -94,7 +95,7 @@ export function GuideComparisonTable({ products }: GuideComparisonTableProps) {
 
                 {/* CTA */}
                 <td className="px-4 py-4 text-center align-top">
-                  <CTAButton href={product.amazonUrl} size="sm">
+                  <CTAButton href={affiliateHref(product.amazonUrl)} size="sm">
                     Check price
                   </CTAButton>
                 </td>

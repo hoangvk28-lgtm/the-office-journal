@@ -4,19 +4,28 @@ pages_build_output_dir = "out"
 
 # Per-click log for the affiliate gateway in functions/go/[[path]].ts.
 #
-# Declared here rather than in the dashboard because this file exists: once a
-# Pages project has a Wrangler config with pages_build_output_dir, Cloudflare
-# treats the file as the source of truth and the dashboard's Bindings section
-# becomes read-only - its "Add" button is greyed out by design.
+# The Analytics Engine binding below is DISABLED (2026-12-08). Declaring it
+# while Analytics Engine is not enabled on the account fails the deploy
+# outright - "Failed to publish your Function. Got error: You need to enable
+# Analytics Engine" - so nothing ships at all, Function included. The
+# Function treats env.AFFILIATE_CLICKS as optional and falls back to
+# console.log, so every click is still logged; it is visible in the Workers
+# real-time logs and shippable via Logpush, just not retained for ~90 days
+# or queryable by SQL.
 #
-# Kept at the top level, NOT under [env.production]. analytics_engine_datasets
-# is a non-inheritable key: overriding any non-inheritable key for a named
-# environment forces every other non-inheritable key to be restated in that
-# same environment or the config fails validation at deploy time. Top-level
-# applies to production, which is what we want, with none of that coupling.
+# That tradeoff is acceptable now that the Associates tag is detached (see
+# CLAUDE.md): the durable log existed to prove to Amazon which clicks were
+# automated, and no click is attributed to us any more.
 #
-# Bindings take effect on the NEXT deployment, so a redeploy is required
-# after this lands. Until then the Function falls back to console.log.
-[[analytics_engine_datasets]]
-binding = "AFFILIATE_CLICKS"
-dataset = "affiliate_clicks"
+# To restore it: enable Analytics Engine at
+# https://dash.cloudflare.com/<account>/workers/analytics-engine, then
+# uncomment the block below and redeploy. Keep it at the top level, NOT under
+# [env.production] - analytics_engine_datasets is a non-inheritable key, and
+# overriding any non-inheritable key for a named environment forces every
+# other one to be restated there or the config fails validation at deploy
+# time. Top level already applies to production. Bindings take effect on the
+# NEXT deployment, so a redeploy is required after it lands.
+#
+# [[analytics_engine_datasets]]
+# binding = "AFFILIATE_CLICKS"
+# dataset = "affiliate_clicks"

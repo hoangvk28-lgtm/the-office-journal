@@ -218,6 +218,15 @@ rel="noopener noreferrer sponsored"
 target="_blank"
 ```
 
+### TRACKING TAG DISABLED SITE-WIDE (2026-12-08)
+
+The Associates tag is no longer attached to any outbound link. The `/go/` gateway below stayed in place and kept blocking automated traffic, yet reported clicks still climbed to roughly 2,000 with no orders behind them - the zero-conversion pattern Amazon treats as invalid traffic, on an account shared with sites that do earn. Rather than keep feeding it, attribution is off: `AMAZON_TAG` is `""` in both `lib/affiliate.ts` and `functions/go/[[path]].ts`, and the Function's `withTag()` appends nothing while the constant is empty (not even an empty `tag=`).
+
+- Links still render as `/go/...` and still pass through the Function, so screening and the click log are intact and re-enabling is a one-line change in each of those two files (the Function cannot import from `lib/`, so both must be set).
+- Do not reintroduce a tag anywhere else - no `?tag=` in a component, a data file or a script-generated href. `components/affiliate/AmazonBountyBanner.tsx` previously built raw tagged `amazon.com` hrefs directly; those are now untagged plain URLs.
+- `/affiliate-disclosure` and `/privacy-policy` state plainly that links currently carry no tracking tag. If the tag is ever restored, that copy must be changed back in the same commit - a disclosure that is wrong in either direction is a compliance problem.
+- `tests/all.mjs` now asserts the redirect contains no `tag=` at all. Re-bundle (`npx esbuild "functions/go/[[path]].ts" --bundle --format=esm --outfile=tests/go.mjs`) and run `tests/screen.mjs` + `tests/all.mjs` after any gateway change.
+
 ### MANDATORY: Affiliate links are never raw amazon.com URLs - always `/go/` (added 2026-12-01)
 
 **Background.** Affiliate click counts spiked far above real traffic, with no corresponding orders, while sibling sites on the same account converted normally. The cause was crawlers following outbound links: the build emitted **321,356 tagged amazon.com URLs across 5,839 pages** (~26-34 per guide), `robots.txt` allowed every SEO/backlink crawler, and the 4,790 new URLs opened by commit `f2561aca` (2026-11-27) plus an IndexNow ping produced a crawl surge that peaked three days later. Sustained zero-conversion click volume is the pattern Amazon flags as "invalid / artificially generated traffic", which risks the whole account - including the sites that actually earn.

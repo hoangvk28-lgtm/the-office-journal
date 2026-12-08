@@ -21,8 +21,10 @@
  *
  * Only two URL shapes are accepted, both validated strictly:
  *
- *     /go/dp/<ASIN>     ->  https://www.amazon.com/dp/<ASIN>?tag=<TAG>
- *     /go/s?k=<query>   ->  https://www.amazon.com/s?k=<query>&tag=<TAG>
+ *     /go/dp/<ASIN>     ->  https://www.amazon.com/dp/<ASIN>
+ *     /go/s?k=<query>   ->  https://www.amazon.com/s?k=<query>
+
+ * As of 2026-12-08 no tracking tag is attached - see AMAZON_TAG below.
  *
  * Anything else returns 404. The destination host is a hardcoded constant and
  * is never taken from user input, so this cannot be abused as an open
@@ -30,8 +32,33 @@
  * be a far worse problem than the one we are fixing.
  */
 
-const AMAZON_TAG = "theofficejournal-20";
+/**
+ * TRACKING DISABLED 2026-12-08.
+ *
+ * The /go/ gateway (bot screening, HEAD never redirected, no affiliate URL in
+ * the HTML) cut the harvestable surface to zero, and clicks still climbed to
+ * ~2,000 with no orders behind them. Since sustained zero-conversion click
+ * volume is what puts the whole Associates account at risk - including the
+ * sibling sites that actually earn - the tag is no longer attached to any
+ * outbound link. Links still work and still pass through this Function, so
+ * screening and the click log stay intact; Amazon simply attributes nothing
+ * to us, so no click can be counted against the account.
+ *
+ * To re-enable, set AMAZON_TAG back to the Associates id. withTag() picks it
+ * up automatically and nothing else needs to change.
+ */
+const AMAZON_TAG = "";
 const AMAZON_ORIGIN = "https://www.amazon.com";
+
+/**
+ * Append the Associates tag only when one is configured. With AMAZON_TAG
+ * empty this returns the URL untouched, so no `tag=` ever reaches Amazon -
+ * not even an empty `tag=`, which would still be a tracked request shape.
+ */
+function withTag(url: string): string {
+  if (!AMAZON_TAG) return url;
+  return url + (url.includes("?") ? "&" : "?") + `tag=${AMAZON_TAG}`;
+}
 
 /** Amazon ASINs are exactly 10 uppercase alphanumerics. */
 const ASIN_RE = /^[A-Z0-9]{10}$/;
@@ -80,13 +107,13 @@ function resolveTarget(segments: string[], url: URL): string | null {
   if (segments[0] === "dp" && segments.length === 2) {
     const asin = segments[1].toUpperCase();
     if (!ASIN_RE.test(asin)) return null;
-    return `${AMAZON_ORIGIN}/dp/${asin}?tag=${AMAZON_TAG}`;
+    return withTag(`${AMAZON_ORIGIN}/dp/${asin}`);
   }
 
   if (segments[0] === "s" && segments.length === 1) {
     const k = url.searchParams.get("k");
     if (!k || !SEARCH_RE.test(k)) return null;
-    return `${AMAZON_ORIGIN}/s?k=${encodeURIComponent(k)}&tag=${AMAZON_TAG}`;
+    return withTag(`${AMAZON_ORIGIN}/s?k=${encodeURIComponent(k)}`);
   }
 
   return null;

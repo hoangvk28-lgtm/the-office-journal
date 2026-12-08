@@ -1,4 +1,15 @@
-﻿export const AMAZON_TAG = "theofficejournal-20";
+﻿/**
+ * Associates tracking tag. EMPTY as of 2026-12-08: tracking is disabled
+ * site-wide because click volume kept climbing to ~2,000/day with no orders
+ * behind it even after the /go/ gateway removed every harvestable affiliate
+ * URL and started blocking automated traffic. Sustained zero-conversion
+ * clicks are what Amazon flags as invalid traffic, and the account is shared
+ * with sites that do earn, so no link attributes anything to us for now.
+ *
+ * Re-enabling means setting this AND the AMAZON_TAG constant in
+ * functions/go/[[path]].ts (the Function cannot import from here).
+ */
+export const AMAZON_TAG = "";
 
 /**
  * Canonical, UNTAGGED product URL for an ASIN (e.g. "B076HCCQZQ").

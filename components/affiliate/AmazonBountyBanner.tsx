@@ -1,5 +1,4 @@
 import Image from "next/image";
-import { AMAZON_TAG } from "@/lib/affiliate";
 import { clsx } from "@/lib/utils";
 
 type BountyVariant = "prime" | "primeYoungAdults" | "haul";
@@ -24,21 +23,21 @@ const VARIANTS: Record<
     heading: "New to Amazon Prime?",
     body: "Get fast, free shipping on every pick in this guide, plus Prime Video and exclusive deals.",
     cta: "Try Prime Free",
-    href: `https://www.amazon.com/amazonprime?tag=${AMAZON_TAG}`,
+    href: "https://www.amazon.com/amazonprime",
   },
   primeYoungAdults: {
     eyebrow: "Prime for Young Adults",
     heading: "Student or 18-24? Save more.",
     body: "Get Prime free for 6 months, then 50% off, plus 5% cash back on electronics and more.",
     cta: "Check Eligibility",
-    href: `https://www.amazon.com/primeyoungadult?tag=${AMAZON_TAG}`,
+    href: "https://www.amazon.com/primeyoungadult",
   },
   haul: {
     eyebrow: "Amazon Haul",
     heading: "Want it even cheaper?",
     body: "Browse budget-friendly finds starting at just $2.99 on Amazon Haul.",
     cta: "Shop Amazon Haul",
-    href: `https://www.amazon.com/haul?tag=${AMAZON_TAG}`,
+    href: "https://www.amazon.com/haul",
   },
 };
 

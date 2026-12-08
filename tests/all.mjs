@@ -21,7 +21,9 @@ let bad = 0;
 const queries = readFileSync(`${dir}/queries.txt`, "utf8").trim().split("\n");
 for (const q of queries) {
   const res = call(`/go/s?k=${q}`);
-  if (res.status !== 302 || !res.headers.get("location").includes("tag=theofficejournal-20")) {
+  // No tag is attached as of 2026-12-08, and none must creep back in.
+  const loc = res.headers.get("location") ?? "";
+  if (res.status !== 302 || !loc.startsWith("https://www.amazon.com/s?k=") || loc.includes("tag=")) {
     if (bad < 5) console.log("FAIL search:", decodeURIComponent(q), res.status);
     bad++;
   }
@@ -32,7 +34,7 @@ const asins = readFileSync(`${dir}/asins.txt`, "utf8").trim().split("\n");
 let badA = 0;
 for (const a of asins) {
   const res = call(`/go/dp/${a}`);
-  if (res.status !== 302 || res.headers.get("location") !== `https://www.amazon.com/dp/${a}?tag=theofficejournal-20`) { badA++; }
+  if (res.status !== 302 || res.headers.get("location") !== `https://www.amazon.com/dp/${a}`) { badA++; }
 }
 console.log(`ASIN links:     ${asins.length - badA}/${asins.length} redirect correctly`);
 
